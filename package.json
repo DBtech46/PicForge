@@ -55,7 +55,7 @@
     "resend": "^6.2.2",
     "stripe": "^19.1.0",
     "together-ai": "^0.22.0",
-    "zustand": "^5.0.8"
+    "zustand": "^5.0.9"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
